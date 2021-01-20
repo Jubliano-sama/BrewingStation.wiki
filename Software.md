@@ -1,0 +1,3 @@
+Om dit project te realiseren maken we gebruik van vele al bestaande programma's en libraries. Voor het coderen gebruiken we bijvoorbeeld VSCode, PyCharm, en nano om dingen direct op de Raspberry Pi aan te passen. Voor het hardware-design wordt Solidworks gebruikt omdat ze daar bij Were Di 3 veel ervaring mee hebben.
+
+Op moment maken wij gebruik wij de externe GPIOzero en RPi.GPIO libraries voor het aansturen van de hardware via de Raspberry Pi. De Telegram-bot wordt aangestuurd door de PyTelegramAPI library, of kortgezegd telebot.
