@@ -9,3 +9,6 @@ Een groter probleem was het opstarten na het algoritmiek project, voor dat proje
 
 ## Prioriteiten
 Ik heb gemerkt dat wij als groep een groot probleem hadden met prioriteiten stellen. We focusten teveel op de kleine dingen, en vergaten het totaalplaatje. Of juist andersom, en we gingen te groot, terwijl we klein moesten blijven. Denk bijvoorbeeld aan alles direct op het platform aan proberen te sluiten, wat tot brand leidde.
+
+## Wat ik heb geleerd
+Ik heb geleerd dat ik met meer structuur moet werken, en dat ik hardware projecten en de bouw ervan heel leuk vind, maar ook stressvol. Een volgend project zou ik graag doen met mensen die ook heel gepassioneerd zijn over een project en veel structuur kunnen bieden. Als ik dit project opnieuw zou doen zou ik allereerst een logboek bijhouden, meer overleggen met de vakdocent, en deadlines stellen. Bovendien zou ik meer op het grote plaatje focussen, en vervolgens meer overleggen met de vakdocenten over de bouw van de machine, en wat handig is.
