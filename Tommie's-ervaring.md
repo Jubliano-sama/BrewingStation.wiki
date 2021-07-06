@@ -4,4 +4,8 @@ CAD(Computer Assisted Design) is een technologie waar ik vóór dit project geen
 
 Naast dat sommige dingen gewoon niet konden, liepen we ook tegen problemen aan bij dingen die wel konden. We hadden vaker hulp nodig dan beschikbaar was, of we hadden niet precies genoeg gewerkt en er mocht iets opnieuw. 
 
+## Motivatie
 Een groter probleem was het opstarten na het algoritmiek project, voor dat project had ik heel vele motivatie om aan het project te werken. Na het project was de drive er voor mij uit. En is er in de opvolgende maanden erg weinig aan het project gewerkt.
+
+## Prioriteiten
+Ik heb gemerkt dat wij als groep een groot probleem hadden met prioriteiten stellen. We focusten teveel op de kleine dingen, en vergaten het totaalplaatje. Of juist andersom, en we gingen te groot, terwijl we klein moesten blijven. Denk bijvoorbeeld aan alles direct op het platform aan proberen te sluiten, wat tot brand leidde.
